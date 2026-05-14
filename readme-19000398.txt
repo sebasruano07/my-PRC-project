@@ -1,2 +1,4 @@
 Hello, GitHub from Sebastian Ruano!
 Carnet: 19000398
+
+Este es mi segundo cambio usando Git.
